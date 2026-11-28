@@ -1200,6 +1200,25 @@ section {
   background: #ffb727;
 }
 
+/* Keep boxicons inside profile buttons from inheriting the info-box icon style */
+.contact .info-box .social-links a i.bx {
+  font-size: inherit;
+  color: inherit;
+  background: none;
+  border-radius: 0;
+  padding: 0;
+  line-height: 1;
+}
+
+.contact .social-links a {
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
 .contact .php-email-form {
   box-shadow: 0 0 30px rgba(214, 215, 216, 0.6);
   padding: 27px;
